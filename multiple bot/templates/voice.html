@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Voice AI</h2>
+
+<input type="file" id="voiceFile">
+
+<input id="voiceQuestion" placeholder="Ask about the voice">
+
+<button onclick="askVoice()">Ask</button>
+
+<div class="wave"></div>
+
+<div id="voiceResult"></div>
+
+<script src="{{ url_for('static', filename='js/voice.js') }}"></script>
+
+{% endblock %}

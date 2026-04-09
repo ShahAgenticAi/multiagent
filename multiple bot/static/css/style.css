@@ -1,0 +1,139 @@
+body{
+margin:0;
+font-family:Segoe UI;
+display:flex;
+height:100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:240px;
+background:#111827;
+color:white;
+padding:25px;
+display:flex;
+flex-direction:column;
+}
+
+.sidebar h2{
+margin-bottom:30px;
+}
+
+.sidebar ul{
+list-style:none;
+padding:0;
+}
+
+.sidebar li{
+margin:15px 0;
+}
+
+.sidebar a{
+color:white;
+text-decoration:none;
+}
+
+.theme-toggle{
+margin-top:auto;
+}
+
+/* MAIN AREA */
+
+.main{
+flex:1;
+padding:40px;
+overflow:auto;
+}
+
+/* CHAT */
+
+.chat-container{
+width:800px;
+max-width:95%;
+margin:auto;
+}
+
+.chat-box{
+height:420px;
+background:white;
+color:black;
+overflow-y:auto;
+padding:20px;
+border-radius:12px;
+margin-bottom:15px;
+font-size:15px;
+}
+/* INPUT */
+
+.input-row{
+display:flex;
+gap:10px;
+}
+
+input{
+flex:1;
+padding:12px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+padding:12px 20px;
+background:#ff3c6f;
+border:none;
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
+
+/* IMAGE DROP AREA */
+
+.drop-zone{
+border:2px dashed #ccc;
+padding:40px;
+text-align:center;
+border-radius:12px;
+margin-bottom:15px;
+}
+
+/* ROBOT AVATAR */
+
+.robot{
+width:90px;
+margin-bottom:10px;
+animation:float 3s infinite ease-in-out;
+}
+
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-10px)}
+100%{transform:translateY(0)}
+}
+
+/* WAVEFORM */
+
+.wave{
+height:60px;
+background:linear-gradient(90deg,#ff3c6f,#ff8aa8);
+margin-top:10px;
+animation:wave 1.2s infinite linear;
+}
+
+@keyframes wave{
+0%{opacity:.3}
+50%{opacity:1}
+100%{opacity:.3}
+}
+
+/* DARK LIGHT */
+
+.light{
+background:#ffffff;
+color:black;
+}
+
+.dark{
+background:#1f2937;
+color:white;
+}

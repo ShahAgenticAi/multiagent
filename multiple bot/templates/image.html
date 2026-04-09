@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Image AI</h2>
+
+<div class="drop-zone" id="dropZone">
+
+Drag & Drop Image Here
+
+<input type="file" id="imageFile">
+
+</div>
+
+<input id="question" placeholder="Ask about the image">
+
+<button onclick="analyzeImage()">Analyze</button>
+
+<div id="imageResult"></div>
+
+<script src="{{ url_for('static', filename='js/image.js') }}"></script>
+
+{% endblock %}

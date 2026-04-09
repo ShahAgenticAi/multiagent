@@ -1,0 +1,6 @@
+import os
+
+class Config:
+    SECRET_KEY = ""
+    UPLOAD_FOLDER = "uploads"
+    MAX_CONTENT_LENGTH = 16 * 1024 * 1024  # 16MB

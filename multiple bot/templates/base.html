@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>SHAH's BOT</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body class="dark">
+
+<div class="sidebar">
+
+<h2>SHAH's BOT</h2>
+
+<ul>
+<li><a href="/">Chat Bot</a></li>
+<li><a href="/image">Image AI</a></li>
+<li><a href="/voice">Voice AI</a></li>
+</ul>
+
+<div class="theme-toggle">
+<button onclick="toggleTheme()">🌙 / ☀️</button>
+</div>
+
+</div>
+
+<div class="main">
+
+{% block content %}
+{% endblock %}
+
+</div>
+
+<script>
+
+function toggleTheme(){
+
+document.body.classList.toggle("light")
+
+}
+
+</script>
+
+</body>
+
+</html>
